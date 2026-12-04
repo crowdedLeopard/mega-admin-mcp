@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-03T03:56:33Z",
+  "generated": "2026-12-04T05:19:11Z",
   "builder_version": "1.0.0",
   "sources": {
     "graph": {
       "operations": 48614
     },
     "azure": {
-      "operations": 6209
+      "operations": 6233
     },
     "powerplatform": {
       "operations": 220,
@@ -20,7 +20,7 @@
     }
   },
   "by_service": {
-    "arm": 6209,
+    "arm": 6233,
     "bap": 10,
     "dataverse": 35,
     "fabric": 621,
@@ -33,8 +33,8 @@
     "retailprices": 1
   },
   "warnings": [],
-  "added": 248,
-  "removed": 6,
-  "duration_seconds": 73,
-  "previous_generated": "2026-12-01T22:46:22Z"
+  "added": 24,
+  "removed": 0,
+  "duration_seconds": 75,
+  "previous_generated": "2026-12-03T03:56:33Z"
 }

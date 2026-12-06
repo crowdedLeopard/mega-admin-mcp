@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T13:27:56Z",
+  "generated": "2026-12-06T13:38:19Z",
   "builder_version": "1.0.0",
   "sources": {
     "graph": {
@@ -35,6 +35,6 @@
   "warnings": [],
   "added": 0,
   "removed": 0,
-  "duration_seconds": 90,
-  "previous_generated": "2026-12-04T05:19:11Z"
+  "duration_seconds": 74,
+  "previous_generated": "2026-12-05T13:27:56Z"
 }

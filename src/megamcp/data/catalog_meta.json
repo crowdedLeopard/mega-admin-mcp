@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-14T21:02:00Z",
+  "generated": "2026-12-16T00:29:25Z",
   "builder_version": "1.0.0",
   "sources": {
     "graph": {
-      "operations": 48614
+      "operations": 48767
     },
     "azure": {
       "operations": 6233
@@ -13,7 +13,7 @@
       "sdk": "powerplatform-management 2.0.3578.333"
     },
     "fabric": {
-      "operations": 623
+      "operations": 633
     },
     "curated": {
       "operations": 79
@@ -23,9 +23,9 @@
     "arm": 6233,
     "bap": 10,
     "dataverse": 35,
-    "fabric": 623,
+    "fabric": 633,
     "flow": 7,
-    "graph": 48614,
+    "graph": 48767,
     "o365mgmt": 4,
     "powerapps": 7,
     "powerbi": 15,
@@ -33,8 +33,8 @@
     "retailprices": 1
   },
   "warnings": [],
-  "added": 0,
+  "added": 163,
   "removed": 0,
-  "duration_seconds": 89,
-  "previous_generated": "2026-12-13T19:13:08Z"
+  "duration_seconds": 98,
+  "previous_generated": "2026-12-14T21:02:00Z"
 }
